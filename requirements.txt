@@ -5,7 +5,7 @@
 # PyTorch: install the wheel for your accelerator first if you need CUDA, e.g.
 #   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu126
 torch==2.11.0
-lightning==2.6.1
+lightning==2.6.6
 numpy==2.4.4
 pandas==3.0.2
 scipy==1.17.1
